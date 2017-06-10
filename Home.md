@@ -4,3 +4,5 @@ Welcome to the Flixpicks wiki!
 ## Our process
 //TODO: Write process wiki pages
 ## Installation, Building, and Running
+[Installation and Setup for Development Environemnt](https://github.com/Flixpicks/Flixpicks/wiki/Installation)
+
