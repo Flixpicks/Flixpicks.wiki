@@ -11,6 +11,7 @@ To set up this project you will need the following tools
   * Get homebrew by installing [https://brew.sh/](https://brew.sh/)
 * Git and a Github account
   * Install git by using the `$ brew install git` command in terminal
+  * You might also want/need to have ssh keys set up on your GitHub account follow the instructions [here](https://help.github.com/articles/connecting-to-github-with-ssh/) to set it up
 * The latest version of Node and NPM
   * Install node by using the `$ brew install node` command in terminal
 * Swift 3.1 and the swift package manager
@@ -19,7 +20,7 @@ To set up this project you will need the following tools
   * Install and Verify you have vapor by following the instructions at the bottom of [this](https://docs.vapor.codes/2.0/getting-started/install-on-macos/) page
 
 ## Getting the Project
-To get the project open up terminal and move to the desired directory. (**NOTE** Its recommended to have a `develop` directory right under your home directory to keep the project. This allows for easy access later.) Next, run the following git command to clone the directory.
+To get the project open up terminal and move to the desired directory. (**NOTE** Its recommended to have a `/develop` directory right under your home directory to keep the project. This allows for easy access later.) Next, run the following git command to clone the directory.
 
 `$ git clone https://github.com/Flixpicks/Flixpicks.git`
 
