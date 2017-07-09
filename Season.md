@@ -1,15 +1,11 @@
 
 # Season
-var show_id: Int
-    var season_num: Int
-    var description: String
-    var release_date: Date
 
 | Row           | Type    | Description                                 |
 |---            |---      |---                                          |
 | show_id       | Int     | ID of the show the season belongs to        | 
 | season_num    | Int     | Season number                               |
-| description   | String  | Description of the show (1000 char limit)   |
+| description   | String  | Description of the season (1000 char limit)   |
 | release_date  | Date    | Date the season was released on             |
 
 ## Requests
