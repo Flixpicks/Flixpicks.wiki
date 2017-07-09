@@ -17,11 +17,39 @@
 |---   |---      |---                             |
 | Get  | /movies | Returns all movies in database | 
 
+Response Example
+
+```
+[
+    {
+        "description": "The Imperial Forces ...",
+        "release_date": "1977-05-25T00:00:00.000Z",
+        "title": "Star Wars: A New Hope",
+        "id": 1,
+        "genre": 1,
+        "age_rating": 13
+    }
+]
+```
+
 ### Get by ID
 
 | Type | Route       |      Description                        | 
 |---   |---          |---                                      |
 | Get  | /movies/:id | Returns movie with the corresponding id | 
+
+Response Example
+
+```
+{
+    "description": "The Imperial Forces ...",
+    "release_date": "1977-05-25T00:00:00.000Z",
+    "title": "Star Wars: A New Hope",
+    "id": 1,
+    "genre": 1,
+    "age_rating": 13
+}
+```
 
 ### Add Movie
 
@@ -47,7 +75,7 @@ Response Example
 {
     "title": "Star Wars: A New Hope",
     "description": "The Imperial Forces ..",
-    "release_date": "1977-05-25 00:00:00",
+    "release_date": "1977-05-25T00:00:00.000Z",
     "age_rating": 13,
     "genre": 1,
     "id": 1
