@@ -16,11 +16,57 @@
 |---   |---        |---                              |
 | Get  | /seasons  | Returns all seasons in database | 
 
+Response Example
+
+```
+[
+    {
+        "description": "First Season of The Flash",
+        "release_date": "2014-10-07T00:00:00.000Z",
+        "show_id": 2,
+        "season_num": 1,
+        "id": 1,
+        "episodes": [
+            {
+                "description": "Orphaned by tragedy and raised by his best friend's father, brilliant CSI Barry Allen gains...",
+                "release_date": "2014-10-07T00:00:00.000Z",
+                "season_id": 1,
+                "episode_num": 1,
+                "id": 1,
+                "title": "Pilot"
+            }
+        ]
+    }
+]
+```
+
 ### Get by ID
 
 | Type | Route        |      Description                             | 
 |---   |---           |---                                           |
 | Get  | /seasons/:id | Returns the season with the corresponding id | 
+
+Response Example
+
+```
+{
+    "description": "First Season of The Flash",
+    "release_date": "2014-10-07T00:00:00.000Z",
+    "show_id": 2,
+    "season_num": 1,
+    "id": 1,
+    "episodes": [
+        {
+            "description": "Orphaned by tragedy and raised by his best friend's father, brilliant CSI Barry Allen gains...",
+            "release_date": "2014-10-07T00:00:00.000Z",
+            "season_id": 1,
+            "episode_num": 1,
+            "id": 1,
+            "title": "Pilot"
+        }
+    ]
+}
+```
 
 ### Add Season
 
@@ -39,14 +85,31 @@ Body Example
 }
 ```
 
+Response Example
+
+```
+{
+    "description": "First Season of The Flash",
+    "release_date": "2014-10-07T00:00:00.000Z",
+    "show_id": 2,
+    "season_num": 1,
+    "id": 1,
+    "episodes": []
+}
+```
+
 ### Delete Season
 
-| Type    | Route             |      Description                            | 
-|---      |---                |---                                          |
+| Type    | Route             |      Description                             | 
+|---      |---                |---                                           |
 | Delete  | /seasons/:id      | Deletes the season with the corresponding id | 
+
+Response Example
 
 ### Clear Seasons
 
-| Type    | Route    |      Description                   | 
-|---      |---       |---                                 |
+| Type    | Route    |      Description                     | 
+|---      |---       |---                                   |
 | Delete  | /seasons  | Deletes all seasons in the database | 
+
+Response Example
