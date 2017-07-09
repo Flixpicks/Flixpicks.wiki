@@ -20,7 +20,7 @@
 
 | Type | Route        |      Description                             | 
 |---   |---           |---                                           |
-| Get  | /season/:id  | Returns the season with the corresponding id | 
+| Get  | /seasons/:id | Returns the season with the corresponding id | 
 
 ### Add Season
 
