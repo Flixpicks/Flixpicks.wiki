@@ -2,6 +2,7 @@
 
 | Row           | Type   | Description                                   |
 |---            |---     |---                                            |
+| id            | Int    | Unique movie id                               | 
 | title         | String | Title of the movie                            | 
 | description   | String | Description of the movie (limit 1000 chars)   | 
 | release_date  | Date   | Date the movie was released                   |
@@ -37,6 +38,19 @@ Body Example
     "release_date": "1977-05-25 00:00:00",
     "age_rating": 13,
     "genre": 1
+}
+```
+
+Response Example
+
+```
+{
+    "title": "Star Wars: A New Hope",
+    "description": "The Imperial Forces ..",
+    "release_date": "1977-05-25 00:00:00",
+    "age_rating": 13,
+    "genre": 1,
+    "id": 1
 }
 ```
 
