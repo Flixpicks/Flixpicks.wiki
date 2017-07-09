@@ -82,6 +82,22 @@ Response Example
 }
 ```
 
+### Update Movie
+
+| Type  | Route         |      Description                                      | 
+|---    |---            |---                                                    |
+| Post  | /movies/:id   | Updates the information of move with corresponding id | 
+
+Body Example (only include fields you want to update)
+
+```
+{
+    "description": "Luke Skywalker ..",
+}
+```
+
+Response Example
+
 ### Delete Movie
 
 | Type    | Route            |      Description                            | 
