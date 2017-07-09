@@ -6,3 +6,6 @@ Welcome to the Flixpicks wiki!
 ## Installation, Building, and Running
 [Installation and Setup for Development Environemnt](https://github.com/Flixpicks/Flixpicks/wiki/Installation)
 
+##Objects
+
+Movies:(https://github.com/Flixpicks/Flixpicks/wiki/Movies)
