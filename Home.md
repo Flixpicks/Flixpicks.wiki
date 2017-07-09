@@ -8,7 +8,7 @@ Welcome to the Flixpicks wiki!
 
 ## Objects
 
-* [Movie](https://github.com/Flixpicks/Flixpicks/wiki/Movies)
-* [Show](https://github.com/Flixpicks/Flixpicks/wiki/Shows)
-* [Season](https://github.com/Flixpicks/Flixpicks/wiki/Seasons)
-* [Episode](https://github.com/Flixpicks/Flixpicks/wiki/Episodes)
+* [Movie](https://github.com/Flixpicks/Flixpicks/wiki/Movie)
+* [Show](https://github.com/Flixpicks/Flixpicks/wiki/Show)
+* [Season](https://github.com/Flixpicks/Flixpicks/wiki/Season)
+* [Episode](https://github.com/Flixpicks/Flixpicks/wiki/Episode)
