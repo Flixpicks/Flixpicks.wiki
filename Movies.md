@@ -32,7 +32,7 @@ Body Example
 
 ```
 {
-    "title": "Next",
+    "title": "Star Wars: A New Hope",
     "description": "The Imperial Forces ..",
     "release_date": "1977-05-25 00:00:00",
     "age_rating": 13,
