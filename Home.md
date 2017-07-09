@@ -8,4 +8,4 @@ Welcome to the Flixpicks wiki!
 
 ## Objects
 
-[Movies]:(https://github.com/Flixpicks/Flixpicks/wiki/Movies)
+[Movies](https://github.com/Flixpicks/Flixpicks/wiki/Movies)
