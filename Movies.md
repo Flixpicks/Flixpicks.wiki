@@ -1,0 +1,52 @@
+# Movie
+
+| Row           | Type   | Description                                   |
+|---            |---     |---                                            |
+| title         | String | Title of the movie                            | 
+| release_date  | Date   | Date the movie was released                   |
+|  age_rating   | Int    | Enum value that corresponds to an age rating  | 
+|  genre        | Int    | Enum value that corresponds to a genre        | 
+
+## Requests
+
+### Index
+
+| Type | Route   |      Description               | 
+|---   |---      |---                             |
+| Get  | /movies | Returns all movies in database | 
+
+### Get by ID
+
+| Type | Route       |      Description                        | 
+|---   |---          |---                                      |
+| Get  | /movies/:id | Returns movie with the corresponding id | 
+
+### Add Movie
+
+| Type  | Route       |      Description                       | 
+|---    |---          |---                                     |
+| Post  | /movies    | Adds new movie to the database          | 
+
+Body Example
+
+```
+{
+    "title": "Next",
+    "description": "The Imperial Forces ..",
+    "release_date": "1977-05-25 00:00:00",
+    "age_rating": 13,
+    "genre": 1
+}
+```
+
+### Delete Movie
+
+| Type    | Route            |      Description                            | 
+|---      |---               |---                                          |
+| Delete  | /movies/:id      | Deletes the movie with the corresponding id | 
+
+### Clear Movies
+
+| Type    | Route    |      Description                   | 
+|---      |---       |---                                 |
+| Delete  | /movies  | Deletes all movies in the database | 
