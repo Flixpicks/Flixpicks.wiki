@@ -23,7 +23,7 @@
 |---   |---          |---                                      |
 | Get  | /shows/:id  | Returns show with the corresponding id | 
 
-### Add Movie
+### Add Show
 
 | Type  | Route       |      Description                       | 
 |---    |---          |---                                     |
