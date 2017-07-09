@@ -16,11 +16,39 @@
 |---   |---         |---                               |
 | Get  | /episodes  | Returns all episodes in database | 
 
+Response Example
+
+```
+[
+    {
+        "description": "Orphaned by tragedy and raised by his best friend's father, brilliant CSI Barry Allen gains...",
+        "release_date": "2014-10-07T00:00:00.000Z",
+        "season_id": 1,
+        "episode_num": 1,
+        "id": 1,
+        "title": "Pilot"
+    }
+]
+```
+
 ### Get by ID
 
 | Type | Route          |      Description                               | 
 |---   |---             |---                                             |
 | Get  | /episodes/:id  | Returns the episode with the corresponding id  | 
+
+Response Example
+
+```
+{
+    "description": "Orphaned by tragedy and raised by his best friend's father, brilliant CSI Barry Allen gains...",
+    "release_date": "2014-10-07T00:00:00.000Z",
+    "season_id": 1,
+    "episode_num": 1,
+    "id": 1,
+    "title": "Pilot"
+}
+```
 
 ### Add Episode
 
@@ -40,14 +68,31 @@ Body Example
 }
 ```
 
+Response Example
+
+```
+{
+    "description": "Orphaned by tragedy and raised by his best friend's father, brilliant CSI Barry Allen...",
+    "release_date": "2014-10-07T00:00:00.000Z",
+    "season_id": 1,
+    "episode_num": 1,
+    "id": 1,
+    "title": "Pilot"
+}
+```
+
 ### Delete Episode
 
 | Type    | Route              |      Description                              | 
 |---      |---                 |---                                            |
 | Delete  | /episodes/:id      | Deletes the episode with the corresponding id | 
 
+Response Example
+
 ### Clear Episodes
 
 | Type    | Route      |      Description                     | 
 |---      |---         |---                                   |
 | Delete  | /episodes  | Deletes all episodes in the database | 
+
+Response Example
