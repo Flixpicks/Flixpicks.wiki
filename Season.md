@@ -32,10 +32,10 @@ Body Example
 
 ```
 {
-    "showID": 1,
-    "seasonNum":2,
+    "show_id": 1,
+    "season_num":2,
     "description": "Second season of The Flash",
-    "releaseDate": "2015-10-14 00:00:00"
+    "release_date": "2015-10-14 00:00:00"
 }
 ```
 
