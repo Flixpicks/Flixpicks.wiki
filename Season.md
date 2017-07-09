@@ -78,9 +78,9 @@ Body Example
 
 ```
 {
-    "show_id": 1,
+    "show_id": 2,
     "season_num":2,
-    "description": "Second season of The Flash",
+    "description": "First Season of The Flash",
     "release_date": "2015-10-14 00:00:00"
 }
 ```
@@ -97,6 +97,23 @@ Response Example
     "episodes": []
 }
 ```
+
+### Update Season
+
+| Type  | Route              |      Description                       | 
+|---    |---                 |---                                     |
+| Patch  | /seasons/:id      | Updates season information based on id | 
+
+Body Example (only include the fields you want to update)
+
+```
+{
+    "description": "Second season of The Flash"
+}
+```
+
+Response Example
+
 
 ### Delete Season
 
