@@ -49,4 +49,4 @@ Body Example
 
 | Type    | Route    |      Description                   | 
 |---      |---       |---                                 |
-| Delete  | /shows  | Deletes all seasons in the database | 
+| Delete  | /seasons  | Deletes all seasons in the database | 
