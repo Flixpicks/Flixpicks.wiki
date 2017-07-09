@@ -81,6 +81,22 @@ Response Example
 }
 ```
 
+### Update Episode
+
+| Type  | Route         |      Description                              | 
+|---    |---            |---                                            |
+| Patch | /episodes/:id | Updates the episode with the corresponding id | 
+
+Body Example (only include the fields you want to update)
+
+```
+{
+    "description": "Barry Allen is a CSI..."
+}
+```
+
+Response Example
+
 ### Delete Episode
 
 | Type    | Route              |      Description                              | 
