@@ -46,7 +46,7 @@ Body Example
 |---      |---                 |---                                            |
 | Delete  | /episodes/:id      | Deletes the episode with the corresponding id | 
 
-### Clear Seasons
+### Clear Episodes
 
 | Type    | Route      |      Description                     | 
 |---      |---         |---                                   |
