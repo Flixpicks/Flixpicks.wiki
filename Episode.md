@@ -1,11 +1,5 @@
 # Episode
 
-var season_id: Int
-    var episode_num: Int
-    var title: String
-    var description: String
-    var release_date: Date
-
 | Row           | Type      | Description                                  |
 |---            |---        |---                                           |
 | season_id     | Int       | ID of the season the show belongs to         | 
