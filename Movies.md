@@ -3,6 +3,7 @@
 | Row           | Type   | Description                                   |
 |---            |---     |---                                            |
 | title         | String | Title of the movie                            | 
+| description   | String | Description of the movie (limit 1000 chars)   | 
 | release_date  | Date   | Date the movie was released                   |
 |  age_rating   | Int    | Enum value that corresponds to an age rating  | 
 |  genre        | Int    | Enum value that corresponds to a genre        | 
