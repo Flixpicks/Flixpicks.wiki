@@ -121,6 +121,22 @@ Response Example
 }
 ```
 
+### Update Show
+
+| Type   | Route       |      Description                       | 
+|---     |---          |---                                     |
+| Patch  | /shows/:id  | Update the fields of a show         | 
+
+Body Example (only include fields that you want to update)
+
+```
+{
+    "description": "Central City...",
+}
+```
+
+Response Example
+
 ### Delete Show
 
 | Type    | Route            |      Description                            | 
