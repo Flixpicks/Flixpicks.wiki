@@ -15,13 +15,17 @@
 
 | Type | Route   |      Description               | 
 |---   |---      |---                             |
-| Get  | /shows  | Returns all shows in database | 
+| Get  | /shows  | Returns all shows in database  | 
+
+Response Example
 
 ### Get by ID
 
 | Type | Route       |      Description                        | 
 |---   |---          |---                                      |
 | Get  | /shows/:id  | Returns show with the corresponding id | 
+
+Response Example
 
 ### Add Show
 
@@ -41,14 +45,32 @@ Body Example
 }
 ```
 
+Response Example
+
+```
+{
+    "release_date": "2014-10-14T00:00:00.000Z",
+    "seasons": [],
+    "id": 1,
+    "genre": 1,
+    "description": "Barry Allen is the...",
+    "title": "The Flash",
+    "age_rating": 13
+}
+```
+
 ### Delete Show
 
 | Type    | Route            |      Description                            | 
 |---      |---               |---                                          |
 | Delete  | /shows/:id      | Deletes the show with the corresponding id | 
 
+Response Example
+
 ### Clear Shows
 
 | Type    | Route    |      Description                   | 
 |---      |---       |---                                 |
 | Delete  | /shows  | Deletes all shows in the database | 
+
+Response Example
