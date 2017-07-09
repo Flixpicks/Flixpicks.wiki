@@ -19,6 +19,38 @@
 
 Response Example
 
+```
+[
+    {
+        "release_date": "2014-10-14T00:00:00.000Z",
+        "seasons": [
+            {
+                "description": "First Season of The Flash",
+                "release_date": "2014-10-07T00:00:00.000Z",
+                "show_id": 2,
+                "season_num": 1,
+                "id": 1,
+                "episodes": [
+                    {
+                        "description": "Orphaned by tragedy and raised by his best friend's father, brilliant CSI Barry Allen gains...",
+                        "release_date": "2014-10-07T00:00:00.000Z",
+                        "season_id": 1,
+                        "episode_num": 1,
+                        "id": 1,
+                        "title": "Pilot"
+                    }
+                ]
+            }
+        ],
+        "id": 2,
+        "genre": 1,
+        "description": "Test.",
+        "title": "The Flash",
+        "age_rating": 13
+    }
+]
+```
+
 ### Get by ID
 
 | Type | Route       |      Description                        | 
@@ -26,6 +58,36 @@ Response Example
 | Get  | /shows/:id  | Returns show with the corresponding id | 
 
 Response Example
+
+```
+{
+    "release_date": "2014-10-14T00:00:00.000Z",
+    "seasons": [
+        {
+            "description": "First Season of The Flash",
+            "release_date": "2014-10-07T00:00:00.000Z",
+            "show_id": 2,
+            "season_num": 1,
+            "id": 1,
+            "episodes": [
+                {
+                    "description": "Orphaned by tragedy and raised by his best friend's father, brilliant CSI Barry Allen gains...",
+                    "release_date": "2014-10-07T00:00:00.000Z",
+                    "season_id": 1,
+                    "episode_num": 1,
+                    "id": 1,
+                    "title": "Pilot"
+                }
+            ]
+        }
+    ],
+    "id": 2,
+    "genre": 1,
+    "description": "Test.",
+    "title": "The Flash",
+    "age_rating": 13
+}
+```
 
 ### Add Show
 
