@@ -104,12 +104,8 @@ Response Example
 |---      |---               |---                                          |
 | Delete  | /movies/:id      | Deletes the movie with the corresponding id | 
 
-Response Example
-
 ### Clear Movies
 
 | Type    | Route    |      Description                   | 
 |---      |---       |---                                 |
 | Delete  | /movies  | Deletes all movies in the database | 
-
-Response Example
