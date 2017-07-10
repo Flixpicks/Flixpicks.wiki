@@ -123,9 +123,9 @@ Response Example
 
 ### Update Show
 
-| Type   | Route       |      Description                       | 
-|---     |---          |---                                     |
-| Patch  | /shows/:id  | Update the fields of a show         | 
+| Type   | Route       |      Description             | 
+|---     |---          |---                           |
+| Patch  | /shows/:id  | Update the fields of a show  | 
 
 Body Example (only include fields that you want to update)
 
@@ -135,20 +135,14 @@ Body Example (only include fields that you want to update)
 }
 ```
 
-Response Example
-
 ### Delete Show
 
-| Type    | Route            |      Description                            | 
-|---      |---               |---                                          |
-| Delete  | /shows/:id      | Deletes the show with the corresponding id | 
-
-Response Example
+| Type    | Route            |      Description                          | 
+|---      |---               |---                                        |
+| Delete  | /shows/:id       | Deletes the show with the corresponding id | 
 
 ### Clear Shows
 
-| Type    | Route    |      Description                   | 
-|---      |---       |---                                 |
-| Delete  | /shows  | Deletes all shows in the database | 
-
-Response Example
+| Type    | Route    |      Description                  | 
+|---      |---       |---                                |
+| Delete  | /shows   | Deletes all shows in the database | 
