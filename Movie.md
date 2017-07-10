@@ -96,8 +96,6 @@ Body Example (only include fields you want to update)
 }
 ```
 
-Response Example
-
 ### Delete Movie
 
 | Type    | Route            |      Description                            | 
