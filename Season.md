@@ -112,21 +112,14 @@ Body Example (only include the fields you want to update)
 }
 ```
 
-Response Example
-
-
 ### Delete Season
 
 | Type    | Route             |      Description                             | 
 |---      |---                |---                                           |
 | Delete  | /seasons/:id      | Deletes the season with the corresponding id | 
 
-Response Example
-
 ### Clear Seasons
 
 | Type    | Route    |      Description                     | 
 |---      |---       |---                                   |
 | Delete  | /seasons  | Deletes all seasons in the database | 
-
-Response Example
