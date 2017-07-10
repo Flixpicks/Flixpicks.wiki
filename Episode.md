@@ -95,20 +95,14 @@ Body Example (only include the fields you want to update)
 }
 ```
 
-Response Example
-
 ### Delete Episode
 
 | Type    | Route              |      Description                              | 
 |---      |---                 |---                                            |
-| Delete  | /episodes/:id      | Deletes the episode with the corresponding id | 
-
-Response Example
+| Delete  | /episodes/:id      | Deletes the episode with the corresponding id |
 
 ### Clear Episodes
 
 | Type    | Route      |      Description                     | 
 |---      |---         |---                                   |
-| Delete  | /episodes  | Deletes all episodes in the database | 
-
-Response Example
+| Delete  | /episodes  | Deletes all episodes in the database |
