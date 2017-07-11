@@ -7,4 +7,4 @@ Welcome to the Flixpicks wiki!
 [Installation and Setup for Development Environemnt](https://github.com/Flixpicks/Flixpicks/wiki/Installation)
 
 ## Model and Controllers
-[Models and Controllers] ()
+[Models and Controllers](https://github.com/Flixpicks/Flixpicks/wiki/Models-and-Controllers)
