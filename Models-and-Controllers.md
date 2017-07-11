@@ -10,6 +10,7 @@
 | Delete    | Deletes an item by id  |
 
 ## List of Model Objects
+* [User](https://github.com/Flixpicks/Flixpicks/wiki/User)
 * [Movie](https://github.com/Flixpicks/Flixpicks/wiki/Movie)
 * [Show](https://github.com/Flixpicks/Flixpicks/wiki/Show)
 * [Season](https://github.com/Flixpicks/Flixpicks/wiki/Season)
