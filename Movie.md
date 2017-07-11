@@ -86,7 +86,7 @@ Response Example
 
 | Type  | Route         |      Description                                      | 
 |---    |---            |---                                                    |
-| Post  | /movies/:id   | Updates the information of move with corresponding id | 
+| Patch  | /movies/:id   | Updates the information of move with corresponding id | 
 
 Body Example (only include fields you want to update)
 
